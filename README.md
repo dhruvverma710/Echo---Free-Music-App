@@ -1,15 +1,8 @@
 # 🎵 Echo — Free Music App
 
-<p align="center">
-  **Music. Simplicity. Freedom.**
-</p>
+**Music. Simplicity. Freedom.**
 
 A modern Android music application designed to deliver a clean, intuitive, and enjoyable music listening experience.
-
-[![Android](https://img.shields.io/badge/Platform-Android-green?logo=android)](https://www.android.com/)
-[![Kotlin](https://img.shields.io/badge/Language-Kotlin-purple?logo=kotlin)](https://kotlinlang.org/)
-[![Jetpack Compose](https://img.shields.io/badge/UI-Jetpack%20Compose-blue)](https://developer.android.com/compose)
-[![Free](https://img.shields.io/badge/Price-Free-brightgreen)]()
 
 ---
 
@@ -17,50 +10,46 @@ A modern Android music application designed to deliver a clean, intuitive, and e
 
 **Echo** is a free Android music application focused on providing a simple, modern, and user-friendly music experience.
 
-The project aims to combine a clean interface with convenient music playback features, making listening to music straightforward and enjoyable.
+Inspired by the open-source Android music project [Meld](https://github.com/FrancescoGrazioso/Meld), Echo aims to build upon existing work while introducing its own customizations, improvements, and features.
 
-Echo is being developed with a focus on usability, performance, and continuous improvement.
+The goal is to make music listening simple, convenient, and enjoyable.
 
 ## ✨ Features
 
-- 🎧 **Modern Music Player** — A clean and intuitive music playback interface.
+- 🎧 **Modern Music Player** — Clean and intuitive music playback interface.
 - 🔍 **Music Search** — Search for your favourite tracks.
 - 🏠 **Music Discovery** — Browse available music.
 - 📚 **Personal Library** — Access your music library.
 - ▶️ **Background Playback** — Continue listening while using other applications.
 - 🔔 **Media Notifications** — Control playback through Android notifications.
-- 🎨 **Modern UI** — A thoughtfully designed Android interface.
+- 🎨 **Modern UI** — A thoughtfully designed interface.
 - ⚡ **Smooth Navigation** — Simple navigation between app sections.
-
-## 📱 Screenshots
-
-*Screenshots coming soon.*
 
 ## 🛠️ Technology Stack
 
 | Technology | Purpose |
 |---|---|
 | Kotlin | Primary programming language |
-| Jetpack Compose | Modern Android UI |
-| Android SDK | Android application development |
+| Jetpack Compose | Android user interface |
+| Android SDK | Android development |
 | Gradle | Build automation |
 | Android Media APIs | Media playback and controls |
 
-## 📥 Download & Installation
+## 📥 Download
 
-Download Echo from the official GitHub Releases page.
+Get the latest available version from GitHub Releases:
 
 **[⬇️ Download Echo](https://github.com/dhruvverma710/Echo---Free-Music-App/releases/latest)**
 
-### Installation Steps
+### Installation
 
 1. Open the [Releases](https://github.com/dhruvverma710/Echo---Free-Music-App/releases) page.
-2. Download the available Echo APK.
+2. Download the Echo APK.
 3. Open the downloaded APK on your Android device.
 4. Allow installation from this source if Android asks.
-5. Complete the installation and launch Echo.
+5. Install and launch Echo.
 
-> **Note:** Version `0.9.2.2` is a debug/testing build, not a production release.
+> **Note:** Version 0.9.2.2 is a debug/testing build and is not intended as a production release.
 
 ## 📋 Release Information
 
@@ -74,9 +63,9 @@ Download Echo from the official GitHub Releases page.
 | Distribution | GitHub Releases |
 | Price | Free |
 
-## 🗺️ Project Roadmap
+## 🗺️ Roadmap
 
-- [x] Modern Android music player interface
+- [x] Modern music player interface
 - [x] Music search and library interface
 - [x] Background playback
 - [x] Media notification controls
@@ -87,9 +76,22 @@ Download Echo from the official GitHub Releases page.
 
 ## 🔄 Updates
 
-Follow the repository and check the [GitHub Releases](https://github.com/dhruvverma710/Echo---Free-Music-App/releases) page for new versions.
+New versions and improvements will be announced through the [GitHub Releases](https://github.com/dhruvverma710/Echo---Free-Music-App/releases) page.
 
 An automated update mechanism is planned for future versions.
+
+## 🙌 Acknowledgements
+
+Echo is inspired by and builds upon the work of open-source music player projects.
+
+Special thanks to:
+
+- **[Meld](https://github.com/FrancescoGrazioso/Meld)** — The primary project that inspired Echo.
+- **[Metrolist](https://github.com/MetrolistGroup/Metrolist)** — An open-source Android music player.
+- **[InnerTune](https://github.com/z-huang/InnerTune)** — An open-source YouTube Music client.
+- **[OuterTune](https://github.com/OuterTune/OuterTune)** — An open-source music player project.
+
+We appreciate the original developers and contributors for their work and contributions to the open-source community.
 
 ## 🤝 Contributing
 
@@ -101,24 +103,27 @@ Contributions, suggestions, and bug reports are welcome.
 
 ## 🐛 Report Issues
 
-Found a problem? Report it through [GitHub Issues](https://github.com/dhruvverma710/Echo---Free-Music-App/issues).
+Found a bug or have a suggestion?
+
+Visit [GitHub Issues](https://github.com/dhruvverma710/Echo---Free-Music-App/issues).
 
 ## 👨‍💻 Developer
 
-**Developed by Dhruv Verma**
+**Developed and maintained by Dhruv Verma**
 
 - GitHub: [@dhruvverma710](https://github.com/dhruvverma710)
 
 ## 📄 License
 
-This project is distributed free of charge. Please check the repository's license file for applicable permissions and conditions.
+Echo incorporates or derives from the Meld open-source project.
+
+Meld is distributed under the GNU General Public License v3.0 (GPL-3.0). Applicable license terms and attribution requirements must be preserved for redistributed derivative code.
+
+- [GNU GPL v3.0](https://www.gnu.org/licenses/gpl-3.0.html)
+- [Original Meld Repository](https://github.com/FrancescoGrazioso/Meld)
 
 ---
 
-<p align="center">
-  Made with ❤️ and Kotlin.
-</p>
+**Made with ❤️ and Kotlin.**
 
-<p align="center">
-  **Echo — Let the music flow.** 🎵
-</p>
+*Echo — Let the music flow.* 🎵
